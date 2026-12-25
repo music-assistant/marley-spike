@@ -18,7 +18,7 @@ aioslimproto==3.6.12
 aiosonos==0.5.2
 aiosqlite==0.22.1
 aiosxm==0.3.1
-aiovban==1.1.0
+aiovban==1.1.1
 alexapy==1.37.0
 async-upnp-client==0.49.0
 audible==0.13.1
